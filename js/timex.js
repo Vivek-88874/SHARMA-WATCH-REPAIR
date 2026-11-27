@@ -2,7 +2,7 @@
 const watches = [
     {
         name: "Timex",
-        brand: "Timex",
+        brand: "TMX",
         price: 2499,
         image: "../gallery/timex/timex1.jpeg"
     },
