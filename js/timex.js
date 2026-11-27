@@ -1,34 +1,13 @@
 // Timex watches data
 const watches = [
     {
-        name: "TMX Classic Watch",
-        brand: "TMX",
+        name: "Timex",
+        brand: "Timex",
         price: 2499,
-        image: "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=800&q=80"
+        image: "../gallery/timex/timex1.jpeg"
     },
-    {
-        name: "TMX Premium Watch",
-        brand: "TMX",
-        price: 2999,
-        image: "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=800&q=80"
-    },
-    {
-        name: "Fria Classic Watch",
-        brand: "Fria",
-        price: 2799,
-        image: "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=800&q=80"
-    },
-    {
-        name: "Timex Signio Watch",
-        brand: "Timex Signio",
-        price: 3499,
-        image: "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=800&q=80"
-    },
-
-
-
-
-    {
+    
+  {
         name: "Guess Classic Watch",
         brand: "Guess",
         price: 1999,
